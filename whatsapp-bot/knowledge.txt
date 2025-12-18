@@ -1,0 +1,11 @@
+=== TÍTULO: Como colocar pedido ===
+Passo 1: Abra o app.
+Passo 2: Vá em "Pedidos"...
+(continua com mais detalhes)...
+
+=== TÍTULO: Horário de atendimento ===
+Nosso atendimento funciona de segunda a sexta, das 9:00 às 18:00. Aos sábados, das 9:00 às 13:00.
+===
+
+=== TÍTULO: Troca e Reembolso ===
+Política: troca em até 30 dias...

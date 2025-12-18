@@ -1,0 +1,38 @@
+[
+  {
+    "text": "TÍTULO: Como colocar pedido.",
+    "meta": {
+      "source": "knowledge.txt"
+    }
+  },
+  {
+    "text": "Passo 1: Abra o app. Passo 2: Vá em \"Pedidos\". (continua com mais detalhes).",
+    "meta": {
+      "source": "knowledge.txt"
+    }
+  },
+  {
+    "text": "TÍTULO: Horário de atendimento.",
+    "meta": {
+      "source": "knowledge.txt"
+    }
+  },
+  {
+    "text": "Nosso atendimento funciona de segunda a sexta, das 9:00 às 18:00. Aos sábados, das 9:00 às 13:00.",
+    "meta": {
+      "source": "knowledge.txt"
+    }
+  },
+  {
+    "text": "TÍTULO: Troca e Reembolso.",
+    "meta": {
+      "source": "knowledge.txt"
+    }
+  },
+  {
+    "text": "Política: troca em até 30 dias.",
+    "meta": {
+      "source": "knowledge.txt"
+    }
+  }
+]

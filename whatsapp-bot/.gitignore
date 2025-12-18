@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Env
+.env
+
+# User data
+user_state.json
+
+# FAISS / embeddings
+index_data/*.index
+index_data/*.npy
+
+# Models / binaries
+models/*.gguf
+llama.cpp/
+*.exe
+
+# OS
+.DS_Store
+Thumbs.db
